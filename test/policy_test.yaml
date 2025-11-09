@@ -1,0 +1,10 @@
+rules:
+- action: TAKE_TASK
+  context:
+    Dmax: 50
+  object:
+    sensitivity_max: 0.5
+  obligations:
+    log: true
+  subject:
+    trust_score_min: 0.0

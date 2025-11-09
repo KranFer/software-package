@@ -1,0 +1,10 @@
+rules:
+  - action: TAKE_TASK
+    context:
+      Dmax: 5       # допускаем очень большие расстояния
+    object:
+      sensitivity_max: 0.8  # разрешаем все задачи до максимальной чувствительности
+    obligations:
+      log: true          # оставляем логирование
+    subject:
+      trust_score_min: 0.0  # минимальный порог доверия, почти все агенты пройдут
